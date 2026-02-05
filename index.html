@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Should I Eat?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>What should I eat?</h1>
+
+    <label for="distance">Search distance (meters)</label>
+    <select id="distance">
+      <option value="50">50 m</option>
+      <option value="100">100 m</option>
+      <option value="200">200 m</option>
+      <option value="500">500 m</option>
+      <option value="1000" selected>1 km</option>
+      <option value="2000">2 km</option>
+      <option value="3000">3 km</option>
+    </select>
+
+    <button id="locateBtn">Help me decide 🍽️</button>
+
+    <div id="result"></div>
+
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
